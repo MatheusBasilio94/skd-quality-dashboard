@@ -1,0 +1,25 @@
+{
+  "date_column": "TestTime",
+  "model_column": "model",
+  "line_column": "TestLine",
+  "phenomenon_column": "Fault Phenomenon",
+  "rejudge_column": "Maintenance",
+  "rejudge_keywords": [
+    "Re-Judge Ok",
+    "Rejudge OK",
+    "rejudge ok"
+  ],
+  "ignore_defects_outside_production_months": true,
+  "exclude_phenomenon_keywords": [],
+  "exclude_model_keywords": [],
+  "exclude_line_keywords": [],
+  "minimum_model_input_for_priority": 100,
+  "duty_type_column": "DutyType",
+  "mando_keywords": [
+    "mando",
+    "man do",
+    "man-do",
+    "man_do",
+    "ManDo"
+  ]
+}
